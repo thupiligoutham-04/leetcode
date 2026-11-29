@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1387-sort-integers-by-the-power-value](https://github.com/thupiligoutham-04/leetcode/tree/master/1387-sort-integers-by-the-power-value) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/thupiligoutham-04/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/thupiligoutham-04/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/thupiligoutham-04/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0935-knight-dialer](https://github.com/thupiligoutham-04/leetcode/tree/master/0935-knight-dialer) |
+| [1387-sort-integers-by-the-power-value](https://github.com/thupiligoutham-04/leetcode/tree/master/1387-sort-integers-by-the-power-value) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/thupiligoutham-04/leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/thupiligoutham-04/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Manacher
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/thupiligoutham-04/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Memoization
+|  |
+| ------- |
+| [1387-sort-integers-by-the-power-value](https://github.com/thupiligoutham-04/leetcode/tree/master/1387-sort-integers-by-the-power-value) |
 <!---LeetCode Topics End-->
