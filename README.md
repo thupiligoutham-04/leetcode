@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0935-knight-dialer](https://github.com/thupiligoutham-04/leetcode/tree/master/0935-knight-dialer) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/thupiligoutham-04/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Manacher
 |  |
