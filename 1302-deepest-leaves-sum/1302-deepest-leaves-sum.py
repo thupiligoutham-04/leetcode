@@ -7,8 +7,6 @@
 class Solution:
     def deepestLeavesSum(self, root: TreeNode | None) -> int:
         q = deque([root])
-        ans = 0
-
         while q:
             ans = 0
             n = len(q)
