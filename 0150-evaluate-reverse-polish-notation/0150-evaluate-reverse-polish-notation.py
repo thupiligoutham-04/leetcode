@@ -15,5 +15,5 @@ class Solution:
                     case '/':
                         stack.append(int(num2 / num1))
             else:
-                stack.append(token)
-        return int(stack[0])   
+                stack.append(int(token))
+        return stack[0]
