@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/thupiligoutham-04/leetcode/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0263-ugly-number) |
 | [0415-add-strings](https://github.com/thupiligoutham-04/leetcode/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/thupiligoutham-04/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1641-count-sorted-vowel-strings](https://github.com/thupiligoutham-04/leetcode/tree/master/1641-count-sorted-vowel-strings) |
