@@ -11,6 +11,10 @@ class Solution:
         def dfs(node, low, high):
             if not node:
                 return 0
-            return (node.val if low <= node.val <= high else 0) + dfs(node.left,low, high) + + dfs(node.right,low, high)
+            if node.val < low:
+                return dfs(node.right,low, high)
+            elif node.val > high:
+                dfs(node.left,low, high)
+            return (node.val if low <= node.val <= high else 0) + dfs(node.left,low, high) + dfs(node.right,low, high)
 
         return dfs(root,low, high)
