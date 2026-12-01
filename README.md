@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/thupiligoutham-04/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/thupiligoutham-04/leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 | [0415-add-strings](https://github.com/thupiligoutham-04/leetcode/tree/master/0415-add-strings) |
 | [0989-add-to-array-form-of-integer](https://github.com/thupiligoutham-04/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1641-count-sorted-vowel-strings](https://github.com/thupiligoutham-04/leetcode/tree/master/1641-count-sorted-vowel-strings) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/thupiligoutham-04/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/thupiligoutham-04/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/thupiligoutham-04/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 | [0935-knight-dialer](https://github.com/thupiligoutham-04/leetcode/tree/master/0935-knight-dialer) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1387-sort-integers-by-the-power-value](https://github.com/thupiligoutham-04/leetcode/tree/master/1387-sort-integers-by-the-power-value) |
@@ -247,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/thupiligoutham-04/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1302-deepest-leaves-sum](https://github.com/thupiligoutham-04/leetcode/tree/master/1302-deepest-leaves-sum) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/thupiligoutham-04/leetcode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
