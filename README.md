@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/thupiligoutham-04/leetcode/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/thupiligoutham-04/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/thupiligoutham-04/leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0263-ugly-number) |
 | [0415-add-strings](https://github.com/thupiligoutham-04/leetcode/tree/master/0415-add-strings) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/thupiligoutham-04/leetcode/tree/master/0066-plus-one) |
 | [0130-surrounded-regions](https://github.com/thupiligoutham-04/leetcode/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/thupiligoutham-04/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0200-number-of-islands](https://github.com/thupiligoutham-04/leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/thupiligoutham-04/leetcode/tree/master/0695-max-area-of-island) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/thupiligoutham-04/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2487-remove-nodes-from-linked-list](https://github.com/thupiligoutham-04/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Recursion
 |  |
