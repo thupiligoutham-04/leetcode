@@ -8,6 +8,6 @@ class Solution:
             else:
                 group[key] = [s]
             
-        ans = [l for l in group.values()]
+        ans =list(group.values())
         
         return ans
