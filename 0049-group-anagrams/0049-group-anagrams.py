@@ -8,11 +8,8 @@ class Solution:
         group = {}
         for s in strs:
             key = self.getCount(s)
-            if key in group:
-                group[key].append(s)
-            else:
-                group[key] = [s]
-            
+            if key  not in group:
+                group[key] = []
+            group[key].append(s)
         ans =list(group.values())
-        
         return ans
