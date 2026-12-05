@@ -7,7 +7,7 @@ class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
         group = {}
         for s in strs:
-            key = self.getCount(s)
+            key = tuple(sorted(s))
             if key  not in group:
                 group[key] = []
             group[key].append(s)
