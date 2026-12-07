@@ -15,9 +15,5 @@ class Solution:
         
         if H[-1] == 'H':
             dp[-2] = 1
-        print(dp)
-        # for i inrange(n-1,0,-1):
-        #     if H[i] == 'H':
-        #         dp[i-1] = 1 
         return sum(dp)
         
