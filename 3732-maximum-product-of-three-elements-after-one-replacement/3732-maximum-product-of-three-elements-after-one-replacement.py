@@ -18,5 +18,4 @@ class Solution:
             elif num < min2:
                 min2 = num
 
-        maximum = max(abs(max1 * max2), abs(min2 * min1), abs(max1 * min1))
-        return 10 ** 5 * maximum
+        return 10 ** 5 * max(abs(max1 * max2), abs(min2 * min1), abs(max1 * min1))
