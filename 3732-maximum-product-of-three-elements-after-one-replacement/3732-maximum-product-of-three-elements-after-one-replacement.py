@@ -1,17 +1,6 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        max1 = max2 = float('-inf')
-        min1 = min2 = float('inf')
-
-        for num in nums:
-            if num > max1:
-                max2, max1 = max1, num
-            elif num > max2:
-                max2 = num
-            
-            if num < min1:
-                min2,  min1 = min1, num
-            elif num < min2:
-                min2 = num
-
-        return pow(10, 5) * max(abs(max1 * max2), abs(min2 * min1), abs(max1 * min1))
+        max2 = nlargest(2, nums)
+        min2 = nsmallest(2, nums)
+        maximum = max(abs(max2[0] * max2[1]), abs(min2[0] * min2[1]), abs(max2[0] * min2[0]))
+        return 10 ** 5 * maximum
