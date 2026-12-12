@@ -14,4 +14,4 @@ class Solution:
             elif num < min2:
                 min2 = num
 
-        return 10 ** 5 * max(abs(max1 * max2), abs(min2 * min1), abs(max1 * min1))
+        return pow(10, 5) * max(abs(max1 * max2), abs(min2 * min1), abs(max1 * min1))
