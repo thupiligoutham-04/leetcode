@@ -1,6 +1,5 @@
 class Solution:
     def replaceDigits(self, s: str) -> str:
-        res = list(s)
         res = ''
         for i in range(len(s)):
             if i % 2:
