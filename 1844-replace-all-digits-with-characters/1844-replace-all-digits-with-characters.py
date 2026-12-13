@@ -1,6 +1,10 @@
 class Solution:
     def replaceDigits(self, s: str) -> str:
         res = list(s)
-        for i in range(1, len(s), 2):
-            res[i] = chr(ord(res[i-1]) + int(res[i]))
-        return ''.join(res)
+        res = ''
+        for i in range(len(s)):
+            if i % 2:
+                res += chr(ord(s[i-1]) + int(s[i]))
+            else:
+                res += s[i]
+        return res
