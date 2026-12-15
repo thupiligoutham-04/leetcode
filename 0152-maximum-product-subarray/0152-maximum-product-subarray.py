@@ -1,6 +1,6 @@
 class Solution:
     def maxProduct(self, nums: list[int]) -> int:
-        res = max(nums)
+        res = nums[0]
         curr_max = curr_min = 1
         for num in nums:
             temp = curr_max * num
