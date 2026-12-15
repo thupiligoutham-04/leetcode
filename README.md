@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/thupiligoutham-04/leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/thupiligoutham-04/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/thupiligoutham-04/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/thupiligoutham-04/leetcode/tree/master/0130-surrounded-regions) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
 | [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 | [0935-knight-dialer](https://github.com/thupiligoutham-04/leetcode/tree/master/0935-knight-dialer) |
 | [1137-n-th-tribonacci-number](https://github.com/thupiligoutham-04/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -286,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
