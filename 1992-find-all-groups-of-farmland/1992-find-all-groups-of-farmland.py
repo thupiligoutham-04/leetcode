@@ -2,12 +2,10 @@ class Solution:
     def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
         def fun(i, j):
             x,y = i, j
-            while y < n and land[x][y]:
+            while y+1 < n and land[x][y+1]:
                 y += 1
-            y -= 1
-            while x < m and land[x][y]:
+            while x+1 < m and land[x+1][y]:
                 x += 1
-            x -= 1
             ans.append([i, j, x, y])
         m, n = len(land), len(land[0])
         ans = []
