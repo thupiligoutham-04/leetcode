@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/thupiligoutham-04/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/thupiligoutham-04/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/thupiligoutham-04/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/thupiligoutham-04/leetcode/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2409-count-days-spent-together](https://github.com/thupiligoutham-04/leetcode/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/thupiligoutham-04/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/thupiligoutham-04/leetcode/tree/master/3838-weighted-word-mapping) |
