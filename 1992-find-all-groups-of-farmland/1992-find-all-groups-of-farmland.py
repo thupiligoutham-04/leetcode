@@ -11,13 +11,7 @@ class Solution:
         ans = []
         for i in range(m):
             for j in range(n):
-                if land[i][j]:
-                    if i == 0 and j == 0:
-                        fun(i, j)
-                    elif i == 0 and land[i][j-1] == 0:
-                        fun(i, j)
-                    elif j == 0 and land[i-1][j] == 0:
-                        fun(i, j)
-                    elif land[i-1][j] == 0 and land[i][j-1] == 0:
-                        fun(i, j)
+                if not land[i][j] or (i and land[i-1][j]) or (j and land[i][j-1]):
+                    continue
+                fun(i, j)
         return ans
