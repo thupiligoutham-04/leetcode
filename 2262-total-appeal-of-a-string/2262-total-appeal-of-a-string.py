@@ -8,12 +8,9 @@ class Solution:
             dp[idx][s[idx]] = idx
 
         res = 0
-        arr = [0] * n
         for i in range(n):
             sub_total = 0
             for ch in dp[i]:
                 sub_total += dp[i].get(ch, 0) + 1
-            arr[i] = sub_total
             res += sub_total
-        # print(arr)
         return res
