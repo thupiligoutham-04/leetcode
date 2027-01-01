@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/thupiligoutham-04/leetcode/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/thupiligoutham-04/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/thupiligoutham-04/leetcode/tree/master/0066-plus-one) |
@@ -146,11 +147,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/thupiligoutham-04/leetcode/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/thupiligoutham-04/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [2487-remove-nodes-from-linked-list](https://github.com/thupiligoutham-04/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/thupiligoutham-04/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -194,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0042-trapping-rain-water) |
 | [2487-remove-nodes-from-linked-list](https://github.com/thupiligoutham-04/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Matrix
 |  |
