@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/thupiligoutham-04/leetcode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/thupiligoutham-04/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0053-maximum-subarray) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/thupiligoutham-04/leetcode/tree/master/0049-group-anagrams) |
 | [0268-missing-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0268-missing-number) |
 | [1387-sort-integers-by-the-power-value](https://github.com/thupiligoutham-04/leetcode/tree/master/1387-sort-integers-by-the-power-value) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/thupiligoutham-04/leetcode/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
 |  |
