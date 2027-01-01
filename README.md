@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/thupiligoutham-04/leetcode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/thupiligoutham-04/leetcode/tree/master/0049-group-anagrams) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/thupiligoutham-04/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/thupiligoutham-04/leetcode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/thupiligoutham-04/leetcode/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/thupiligoutham-04/leetcode/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/thupiligoutham-04/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/thupiligoutham-04/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/thupiligoutham-04/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
