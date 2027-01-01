@@ -1,7 +1,6 @@
 class Solution:
     def longestOnes(self, nums: list[int], k: int) -> int:
-        ans = left = 0
-        zeroes = 0
+        ans = left = zeroes = 0
         n = len(nums)
         for right in range(n):
             if nums[right] == 0:
@@ -11,5 +10,4 @@ class Solution:
                     zeroes -= 1
                 left += 1
             ans = max(ans, right - left + 1)
-        ans = max(ans, right - left + 1)
         return ans
