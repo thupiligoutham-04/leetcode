@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/thupiligoutham-04/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0200-number-of-islands](https://github.com/thupiligoutham-04/leetcode/tree/master/0200-number-of-islands) |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/thupiligoutham-04/leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/thupiligoutham-04/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0695-max-area-of-island](https://github.com/thupiligoutham-04/leetcode/tree/master/0695-max-area-of-island) |
@@ -322,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/thupiligoutham-04/leetcode/tree/master/0264-ugly-number-ii) |
 ## Divide and Conquer
 |  |
@@ -338,7 +340,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/thupiligoutham-04/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/thupiligoutham-04/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/thupiligoutham-04/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/thupiligoutham-04/leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
